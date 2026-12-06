@@ -172,6 +172,13 @@ body {
 	color: #666666;
 }
 
+#privacy-note {
+	text-align: center;
+	font-size: 12px;
+	color: #666666;
+	margin: 0 10px 10px;
+}
+
 #video-player {
 	max-width: 100%;
 	display: block;
